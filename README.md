@@ -28,6 +28,7 @@ The dashboard provides a comprehensive view of key sales metrics including:
 - DAX (Data Analysis Expressions)
 - Custom Dark Gradient Theme
 
-## 👤 Author
+## snapshot of the project:https://github.com/Abdullahgulzar/POWER-BI-E-COMMERCE-DASHBOARD-/blob/main/Screenshot%202026-04-26%20203936.png
 
+## 👤 Author
 **Abdullah** — Data Analyst / BI Developer
